@@ -4,6 +4,9 @@ Reformatting Graphviz (`.gv` and `.dot` files) code in browser.
 
 https://martin-eden.github.io/web-graphviz_formatter/
 
+Distribution is combined Lua code of command-line tool.
+Which is demo/test of my personal design researh of parsers/compilers.
+
 Using [Fengari][fengari] to run Lua code.
 
 Would welcome your feedback here or in `lua-l` maillist.
