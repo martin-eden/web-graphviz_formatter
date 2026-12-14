@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset = utf-8>
+    <meta name = color-scheme content = dark>
+    <title>Graphviz formatter</title>
+    <link href = 'style.css' rel = stylesheet />
+  </head>
+  <body>
+    <textarea id = 'input' class = 'code-input' cols = 75 rows = 30>
+sTrIcT diGraph somename
+{ # intentionally sloppy shit
+   nOde [ ] x -> { y:a:b } -- z /**nah**/ [attr_1 = val_attr_2; a2 = va2][a3=  va3 a4=va4];
+   subGraph subname { a } [as1= vas1] [as2 = vas2];
+}
+    </textarea>
+    <script src = 'fengari-web.js'></script>
+    <script src = 'reformat_graphviz.lua' type = 'application/lua'></script>
+    <script src = 'add_reformat_function.lua' type = 'application/lua'></script>
+    <script src = 'add_reformat_activator.lua' type = 'application/lua'></script>
+    <div class = center>
+      <div class = button>
+        <button class = button onclick = 'reformat()' title = 'Ctrl+Enter does the same'>
+          Format
+        </button>
+      </div>
+    </div>
+    <br>
+    <div class = center>
+      <a href = 'https://github.com/martin-eden/web-graphviz_formatter'>
+        GitHub
+      </a>
+    </div>
+  </body>
+</html>
