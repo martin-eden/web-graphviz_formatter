@@ -41,3 +41,9 @@ textarea {
 .button:hover {
   background: #555;
 }
+
+.bottom-right {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+}
